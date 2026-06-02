@@ -1,0 +1,24 @@
+# Python cache and environment
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.env
+venv/
+
+# Polars / data engineering outputs
+data/*.csv
+data/*.parquet
+data/*.ndjson
+output/*.csv
+output/*.parquet
+output/*.ndjson
+
+# Editor folders
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
